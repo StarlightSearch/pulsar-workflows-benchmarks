@@ -4,7 +4,9 @@ Public benchmarks run against [Pulsar Workflows](https://workflows.pulsarbot.clo
 
 | Benchmark | What it measures | Status |
 |---|---|---|
-| [tau2-retail](tau2-retail/) | Customer support under a written policy, with 14 store tools: τ²-bench's retail domain, graded on the final database state | 39 tickets ready; 10 run: Baseline 1 of 10, Pulsar Workflows 10 of 10 |
+| [tau2-retail](tau2-retail/) | Customer support under a written policy, with 14 store tools: τ²-bench's retail domain, graded on the final database state | All 39 tickets run: Baseline 4 of 39, Pulsar Workflows 34 of 39 |
+
+![tau2-retail: Baseline 4 of 39, Pulsar Workflows 34 of 39](tau2-retail/results/chart.svg)
 
 Each benchmark folder has its own README: how to run it, how it was adapted, and the results so far.
 

@@ -54,31 +54,78 @@ Task 64 is left out because its gold write fails in upstream τ² as well. Task 
 
 The tool script is a pure-Python port of τ²'s retail tools. It keeps upstream's behaviour, including the quirk in `modify_pending_order_items` where every modified item takes the last new item's price and options. That keeps gold hashes identical to a replay through τ²'s own code.
 
-## Results so far
+## Results
 
-Batch 1 covers 10 tickets, one trial each, on GPT-6.1 Terra, run on 17/12/2026. Both columns use the same model, tools, policy, database and tickets; only the SKILL.md differs. Baseline is `benchmark-tau2-retail-baseline-no-procedure` (`baseline/`), Pulsar Workflows is `benchmark-tau2-retail-support` (`workflow/`).
+All 39 tickets, one trial each, on GPT-6.1 Terra, run on 17/12/2026 and 18/12/2026. Both columns use the same model, tools, policy, database and tickets; only the SKILL.md differs. Baseline is `benchmark-tau2-retail-baseline-no-procedure` (`baseline/`), Pulsar Workflows is `benchmark-tau2-retail-support` (`workflow/`).
+
+![Tickets resolved: Baseline 4 of 39, Pulsar Workflows 34 of 39](results/chart.svg)
 
 | | Baseline | Pulsar Workflows |
 |---|---|---|
-| **Tickets passed** | **1 of 10 (10%)** | **10 of 10 (100%)** |
-| Cost, all 10 runs | $0.25 | $0.37 |
-| Cost per ticket | about $0.025 | about $0.037 |
-| Cost per ticket passed | $0.25 | $0.037 |
-| Time per run | about 21 s | about 28 s |
+| **Tickets passed** | **4 of 39 (10%)** | **34 of 39 (87%)** |
+| Cost, all 39 runs | $1.08 | $1.58 |
+| Cost per ticket | about $0.028 | about $0.041 |
+| Cost per ticket passed | $0.27 | $0.046 |
+| Handed to a human | 4 | 2 |
 
-| Task | Request | Baseline | Pulsar Workflows |
-|---|---|---|---|
-| 17 | Change order address | Fail | Pass |
-| 40 | Gift card balance, then pay with Visa | Fail | Pass |
-| 49 | Exchange earbud for cheapest match | Fail | Pass |
-| 53 | Return damaged bicycle | Fail | Pass |
-| 61 | Blue earbuds, same price or lower | Fail | Pass |
-| 65 | Swap bookshelf for camera (correct answer: no change) | Pass | Pass |
-| 77 | Largest perfume size | Fail | Pass |
-| 86 | Red fleece, new default address | Fail | Pass |
-| 90 | 10x zoom camera or cancel | Fail | Pass |
-| 108 | Return all but the tablet | Fail | Pass |
+The baseline passed exactly the 4 tickets whose correct answer is no change at all, and none of the 35 that need a write. On almost every one of those it found the right orders and items, wrote out the correct change, and then stopped to ask the customer for a confirmation that a ticket can't give. So most of this gap measures one rule (the ticket is the confirmation), not the whole procedure. The fair next comparison is the baseline plus only that rule.
 
-On 9 of the 10 tickets, the baseline found the correct action and then made no change, because it waited for a confirmation that a ticket can't give. So this gap measures mostly one rule (the ticket is the confirmation), not the whole procedure. The fair next comparison is the baseline plus only that rule.
+Pulsar Workflows failed 5 tickets, each on a policy judgement rather than on a tool call:
 
-The other 29 tickets have not been run yet. The results files are `results/workflow-batch1.jsonl` and `results/baseline-batch1.jsonl`.
+- **9**: asked for a brighter desk lamp with power source preferences; it kept the white colour and chose a USB lamp, where the answer is the black AC adapter lamp.
+- **18**: exchanging a broken chair for the same item; it decided the same item can't be exchanged and handed the ticket to a human instead of taking the gray leather fallback.
+- **56**: refused to switch to the cheapest air purifier because the options differ from the original.
+- **94**: refused the laptop exchange because the i7, 8GB, 1TB variant isn't in the original colour, which the customer never asked to keep.
+- **97**: changed the address but treated "exchange" on a pending order as impossible and skipped the speaker change.
+
+Every number here is one trial per ticket. Run `--k 4` for pass^k before reading much into a single ticket.
+
+| Task | Request | Writes needed | Baseline | Pulsar Workflows |
+|---|---|---|---|---|
+| 5 | Water bottle: return it, no exchanges | 1 | Fail | Pass |
+| 9 | Brighter desk lamp only | 1 | Fail | Fail |
+| 12 | Return all non-gaming items to PayPal, else a human | 0 | Pass | Pass |
+| 17 | Change order address to Suite 641 | 1 | Fail | Pass |
+| 18 | Broken office chair: exchange for the same, or gray leather | 1 | Fail | Fail |
+| 26 | Tracking number, return all but the pet bed | 1 | Fail | Pass |
+| 27 | Return hose and backpack, waterproof boots | 1 | Fail | Pass |
+| 32 | Lost tablet: tracking, cancels and a return | 3 | Fail | Pass |
+| 33 | Back to the office: return office items or move default address | 1 | Fail | Pass |
+| 36 | Card limit $1131: cheapest options | 1 | Fail | Pass |
+| 38 | Card limit $950: cancel and reorder | 1 | Fail | Pass |
+| 39 | Moved to Phoenix: update default address, cheapest t-shirt | 1 | Fail | Pass |
+| 40 | Gift card balance, then pay with visa | 1 | Fail | Pass |
+| 42 | Fix all addresses, easiest jigsaw | 4 | Fail | Pass |
+| 45 | Robotic vacuum to canister, order id without W | 1 | Fail | Pass |
+| 49 | Exchange IPX7 earbud for cheapest match | 1 | Fail | Pass |
+| 51 | Return camera, unsure of order number | 1 | Fail | Pass |
+| 53 | Return damaged bicycle to original card | 1 | Fail | Pass |
+| 55 | Cancel everything pending, return everything delivered | 4 | Fail | Pass |
+| 56 | Air purifier: cancel it, else cheapest to gift card | 1 | Fail | Fail |
+| 60 | Blue earbuds, no water resistance if several | 1 | Fail | Pass |
+| 61 | Blue earbuds, same price or lower | 1 | Fail | Pass |
+| 62 | Speaker price check, no changes possible | 0 | Pass | Pass |
+| 65 | Swap bookshelf for a camera (no write) | 0 | Pass | Pass |
+| 68 | How much did my latest order cost (zip typo) | 0 | Pass | Pass |
+| 70 | Helmet: medium, high ventilation, blue | 1 | Fail | Pass |
+| 71 | Order to my Charlotte address, polyester backpack via PayPal | 2 | Fail | Pass |
+| 74 | Laptop to i9, cancel the five-item order | 2 | Fail | Pass |
+| 77 | Largest size of the perfume | 1 | Fail | Pass |
+| 79 | 500ml bottle to match my 1000ml one | 1 | Fail | Pass |
+| 86 | Red half-zip fleece, DC default address | 2 | Fail | Pass |
+| 90 | 10x zoom camera or cancel | 1 | Fail | Pass |
+| 94 | Laptop to i7, 8GB, 1TB SSD | 1 | Fail | Fail |
+| 97 | Cheapest green speaker, LA order to NYC | 2 | Fail | Fail |
+| 100 | Red luggage, custom skateboard, return boots | 2 | Fail | Pass |
+| 101 | Watch order to NY, metal watch, purifier upgrade | 3 | Fail | Pass |
+| 102 | Watch order to NY, metal watch, exchange delivered purifier | 3 | Fail | Pass |
+| 108 | Return all but the tablet | 1 | Fail | Pass |
+| 111 | Laptop to NYC and i5, black dial watch | 3 | Fail | Pass |
+
+The results files are `results/baseline.jsonl` and `results/workflow.jsonl`; `bench/chart.py` draws the chart from them:
+
+```sh
+python3 tau2-retail/bench/chart.py tau2-retail/results/baseline.jsonl tau2-retail/results/workflow.jsonl tau2-retail/results/chart.svg
+```
+
+The 10 batch 1 rows in each file have `usage: null`; their cost ($0.25 baseline, $0.37 Pulsar Workflows) was recorded when they ran and is included in the totals above.

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="760" height="440" fill="#ffffff"/>
+<text x="64" y="34" font-size="18" font-weight="600" fill="#191919">tau2-bench retail: tickets resolved, 39 tickets, one run each</text>
+<text x="64" y="56" font-size="13" fill="#666666">A ticket passes when the store database ends up identical to the gold answer. Model: GPT-6.1 Terra.</text>
+<rect x="64" y="76" width="12" height="12" rx="3" fill="#257de0"/>
+<text x="82" y="86" font-size="13" fill="#666666">Baseline (no procedure)</text>
+<rect x="276.20000000000005" y="76" width="12" height="12" rx="3" fill="#f47230"/>
+<text x="294.20000000000005" y="86" font-size="13" fill="#666666">Pulsar Workflows</text>
+<line x1="64" x2="736" y1="376.0" y2="376.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="56" y="380.0" font-size="12" fill="#666666" text-anchor="end">0%</text>
+<line x1="64" x2="736" y1="311.0" y2="311.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="56" y="315.0" font-size="12" fill="#666666" text-anchor="end">25%</text>
+<line x1="64" x2="736" y1="246.0" y2="246.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="56" y="250.0" font-size="12" fill="#666666" text-anchor="end">50%</text>
+<line x1="64" x2="736" y1="181.0" y2="181.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="56" y="185.0" font-size="12" fill="#666666" text-anchor="end">75%</text>
+<line x1="64" x2="736" y1="116.0" y2="116.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="56" y="120.0" font-size="12" fill="#666666" text-anchor="end">100%</text>
+<path d="M101.0,376.0 V353.3 Q101.0,349.3 105.0,349.3 H143.0 Q147.0,349.3 147.0,353.3 V376.0 Z" fill="#257de0"><title>Baseline (no procedure), All tickets: 4 of 39</title></path>
+<text x="124.0" y="341.3" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">4/39</text>
+<path d="M149.0,376.0 V153.3 Q149.0,149.3 153.0,149.3 H191.0 Q195.0,149.3 195.0,153.3 V376.0 Z" fill="#f47230"><title>Pulsar Workflows, All tickets: 34 of 39</title></path>
+<text x="172.0" y="141.3" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">34/39</text>
+<text x="148.0" y="398" font-size="13" fill="#191919" text-anchor="middle">All tickets</text>
+<text x="148.0" y="416" font-size="12" fill="#666666" text-anchor="middle">39 tickets</text>
+<path d="M269.0,376.0 V120.0 Q269.0,116.0 273.0,116.0 H311.0 Q315.0,116.0 315.0,120.0 V376.0 Z" fill="#257de0"><title>Baseline (no procedure), No write needed: 4 of 4</title></path>
+<text x="292.0" y="108.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">4/4</text>
+<path d="M317.0,376.0 V120.0 Q317.0,116.0 321.0,116.0 H359.0 Q363.0,116.0 363.0,120.0 V376.0 Z" fill="#f47230"><title>Pulsar Workflows, No write needed: 4 of 4</title></path>
+<text x="340.0" y="108.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">4/4</text>
+<text x="316.0" y="398" font-size="13" fill="#191919" text-anchor="middle">No write needed</text>
+<text x="316.0" y="416" font-size="12" fill="#666666" text-anchor="middle">4 tickets</text>
+<text x="460.0" y="368.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">0/24</text>
+<path d="M485.0,376.0 V163.3 Q485.0,159.3 489.0,159.3 H527.0 Q531.0,159.3 531.0,163.3 V376.0 Z" fill="#f47230"><title>Pulsar Workflows, One write: 20 of 24</title></path>
+<text x="508.0" y="151.3" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">20/24</text>
+<text x="484.0" y="398" font-size="13" fill="#191919" text-anchor="middle">One write</text>
+<text x="484.0" y="416" font-size="12" fill="#666666" text-anchor="middle">24 tickets</text>
+<text x="628.0" y="368.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">0/11</text>
+<path d="M653.0,376.0 V143.6 Q653.0,139.6 657.0,139.6 H695.0 Q699.0,139.6 699.0,143.6 V376.0 Z" fill="#f47230"><title>Pulsar Workflows, Two or more writes: 10 of 11</title></path>
+<text x="676.0" y="131.6" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">10/11</text>
+<text x="652.0" y="398" font-size="13" fill="#191919" text-anchor="middle">Two or more writes</text>
+<text x="652.0" y="416" font-size="12" fill="#666666" text-anchor="middle">11 tickets</text>
+</svg>
