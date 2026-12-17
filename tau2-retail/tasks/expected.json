@@ -1,0 +1,3006 @@
+{
+ "0": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "a1d26dbec68853754a65a4212e202ff86f5ba28470c8cc99100fcdedcbc9a142",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "1151293680",
+      "4983901480"
+     ],
+     "new_item_ids": [
+      "7706410293",
+      "7747408585"
+     ],
+     "order_id": "#W2378156",
+     "payment_method_id": "credit_card_9513926"
+    },
+    "tool": "exchange_delivered_order_items"
+   }
+  ]
+ },
+ "1": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "0acc73e72aaca263a3cd5de8a1577f594b60870c1319e55fcb3354d253af55c4",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "4983901480"
+     ],
+     "new_item_ids": [
+      "7747408585"
+     ],
+     "order_id": "#W2378156",
+     "payment_method_id": "credit_card_9513926"
+    },
+    "tool": "exchange_delivered_order_items"
+   }
+  ]
+ },
+ "10": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "f08162ba14d2d3ce9ebe4ebc0fa3cd4bdc2876eaaf9d3411802cdba96ea1f41a",
+  "split": "train",
+  "writes": []
+ },
+ "100": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "73eadb83c31014c2f4b5042ba26cf5eade4adf4eadc05dce47f704c5e5f2537a",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "8926329222",
+      "5312063289"
+     ],
+     "new_item_ids": [
+      "7160999700",
+      "6956751343"
+     ],
+     "order_id": "#W3295833",
+     "payment_method_id": "credit_card_3261838"
+    },
+    "tool": "modify_pending_order_items"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "5676696062"
+     ],
+     "order_id": "#W8488728",
+     "payment_method_id": "paypal_3650980"
+    },
+    "tool": "return_delivered_order_items"
+   }
+  ]
+ },
+ "101": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "96af39750d357abbd6f7aa19e895b80d3cb60ddedab4931cb717731830f2b3e4",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "address1": "144 Lakeview Drive",
+     "address2": "Suite 925",
+     "city": "New York",
+     "country": "USA",
+     "order_id": "#W4219264",
+     "state": "NY",
+     "zip": "10228"
+    },
+    "tool": "modify_pending_order_address"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "8886009523"
+     ],
+     "new_item_ids": [
+      "2407258246"
+     ],
+     "order_id": "#W4219264",
+     "payment_method_id": "credit_card_1620755"
+    },
+    "tool": "modify_pending_order_items"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "3076708684"
+     ],
+     "new_item_ids": [
+      "8302289002"
+     ],
+     "order_id": "#W6729841",
+     "payment_method_id": "credit_card_1620755"
+    },
+    "tool": "modify_pending_order_items"
+   }
+  ]
+ },
+ "102": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "e758c8ce7f269f5ca1e9b46ba4010af357234e5578486fa71d267ca490bc0da4",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "address1": "144 Lakeview Drive",
+     "address2": "Suite 925",
+     "city": "New York",
+     "country": "USA",
+     "order_id": "#W4219264",
+     "state": "NY",
+     "zip": "10228"
+    },
+    "tool": "modify_pending_order_address"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "8886009523"
+     ],
+     "new_item_ids": [
+      "2407258246"
+     ],
+     "order_id": "#W4219264",
+     "payment_method_id": "credit_card_1620755"
+    },
+    "tool": "modify_pending_order_items"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "6341716129"
+     ],
+     "new_item_ids": [
+      "8302289002"
+     ],
+     "order_id": "#W3445693",
+     "payment_method_id": "credit_card_1620755"
+    },
+    "tool": "exchange_delivered_order_items"
+   }
+  ]
+ },
+ "103": {
+  "broken": false,
+  "communicate_info": [
+   "286422338955"
+  ],
+  "db_hash": "fbac50e9718b6d0f5d48fb68fd85535048ba660136181b7eccea745a0267e628",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "4900661478",
+      "3614853563"
+     ],
+     "order_id": "#W6239298",
+     "payment_method_id": "credit_card_2112420"
+    },
+    "tool": "return_delivered_order_items"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "7824298782"
+     ],
+     "order_id": "#W9218746",
+     "payment_method_id": "credit_card_2112420"
+    },
+    "tool": "return_delivered_order_items"
+   },
+   {
+    "arguments": {
+     "address1": "921 Park Avenue",
+     "address2": "Suite 892",
+     "city": "Chicago",
+     "country": "USA",
+     "order_id": "#W4860251",
+     "state": "IL",
+     "zip": "60612"
+    },
+    "tool": "modify_pending_order_address"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "5209958006"
+     ],
+     "new_item_ids": [
+      "8964750292"
+     ],
+     "order_id": "#W4860251",
+     "payment_method_id": "credit_card_2112420"
+    },
+    "tool": "modify_pending_order_items"
+   }
+  ]
+ },
+ "104": {
+  "broken": false,
+  "communicate_info": [
+   "286422338955"
+  ],
+  "db_hash": "73643f3e94bd76c036336efea2aa676afa3c2ceeb4b2ec6dd380246e8542524b",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "8479046075"
+     ],
+     "order_id": "#W8660475",
+     "payment_method_id": "credit_card_2112420"
+    },
+    "tool": "return_delivered_order_items"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "7824298782"
+     ],
+     "order_id": "#W9218746",
+     "payment_method_id": "credit_card_2112420"
+    },
+    "tool": "return_delivered_order_items"
+   },
+   {
+    "arguments": {
+     "address1": "921 Park Avenue",
+     "address2": "Suite 892",
+     "city": "Chicago",
+     "country": "USA",
+     "order_id": "#W4860251",
+     "state": "IL",
+     "zip": "60612"
+    },
+    "tool": "modify_pending_order_address"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "5209958006"
+     ],
+     "new_item_ids": [
+      "8964750292"
+     ],
+     "order_id": "#W4860251",
+     "payment_method_id": "credit_card_2112420"
+    },
+    "tool": "modify_pending_order_items"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "4900661478",
+      "3614853563"
+     ],
+     "order_id": "#W6239298",
+     "payment_method_id": "credit_card_2112420"
+    },
+    "tool": "return_delivered_order_items"
+   }
+  ]
+ },
+ "105": {
+  "broken": true,
+  "communicate_info": [],
+  "db_hash": "f08162ba14d2d3ce9ebe4ebc0fa3cd4bdc2876eaaf9d3411802cdba96ea1f41a",
+  "split": "train",
+  "writes": []
+ },
+ "106": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "11f818f6cbd9fc693832c4d85a322229f0820888a5c454690cb986f16cece30d",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "9354168549"
+     ],
+     "new_item_ids": [
+      "2060066974"
+     ],
+     "order_id": "#W3388163",
+     "payment_method_id": "paypal_5334408"
+    },
+    "tool": "exchange_delivered_order_items"
+   }
+  ]
+ },
+ "107": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "909d9320a5e14c4c2e818572f2fe55739ce7a7aa6e62a47a34b88f2aaf64402a",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "1615379700"
+     ],
+     "new_item_ids": [
+      "8106223139"
+     ],
+     "order_id": "#W1304208",
+     "payment_method_id": "paypal_1679017"
+    },
+    "tool": "exchange_delivered_order_items"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "6245746168"
+     ],
+     "new_item_ids": [
+      "3112842858"
+     ],
+     "order_id": "#W8353027",
+     "payment_method_id": "paypal_1679017"
+    },
+    "tool": "exchange_delivered_order_items"
+   }
+  ]
+ },
+ "108": {
+  "broken": false,
+  "communicate_info": [
+   "346.93"
+  ],
+  "db_hash": "cbc67394b273569ba2a0c0ec7cc50059f75bf8a0c2d137457ddc240bca4abbb9",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "9612497925",
+      "7127170374",
+      "6268080249"
+     ],
+     "order_id": "#W1679211",
+     "payment_method_id": "paypal_3022415"
+    },
+    "tool": "return_delivered_order_items"
+   }
+  ]
+ },
+ "109": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "8537ca79c3a54aa95c1c02cbdd445e32b64176f6abdf6ebd6c02e45a583003b8",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "address1": "592 Elm Avenue",
+     "address2": "Suite 978",
+     "city": "Houston",
+     "country": "USA",
+     "order_id": "#W1603792",
+     "state": "TX",
+     "zip": "77242"
+    },
+    "tool": "modify_pending_order_address"
+   },
+   {
+    "arguments": {
+     "address1": "592 Elm Avenue",
+     "address2": "Suite 978",
+     "city": "Houston",
+     "country": "USA",
+     "state": "TX",
+     "user_id": "sophia_martin_8570",
+     "zip": "77242"
+    },
+    "tool": "modify_user_address"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "6501071631"
+     ],
+     "new_item_ids": [
+      "2106335193"
+     ],
+     "order_id": "#W1603792",
+     "payment_method_id": "credit_card_5694100"
+    },
+    "tool": "modify_pending_order_items"
+   }
+  ]
+ },
+ "11": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "8fe49cae1a2c6db7f02ec0bc61333c5228da6422c32f1fcd1dc33c1891ee00a6",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "4579334072",
+      "1421289881",
+      "6117189161",
+      "4947717507"
+     ],
+     "order_id": "#W5490111",
+     "payment_method_id": "credit_card_3124723"
+    },
+    "tool": "return_delivered_order_items"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "5796612084"
+     ],
+     "order_id": "#W7387996",
+     "payment_method_id": "paypal_9497703"
+    },
+    "tool": "return_delivered_order_items"
+   }
+  ]
+ },
+ "110": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "b0bb98476a42efed9e72afb220cb2be13982124155a59ca55f2d74b011913b49",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "address1": "760 Elm Avenue",
+     "address2": "Suite 564",
+     "city": "Houston",
+     "country": "USA",
+     "order_id": "#W1092119",
+     "state": "TX",
+     "zip": "77034"
+    },
+    "tool": "modify_pending_order_address"
+   },
+   {
+    "arguments": {
+     "address1": "760 Elm Avenue",
+     "address2": "Suite 564",
+     "city": "Houston",
+     "country": "USA",
+     "state": "TX",
+     "user_id": "sophia_martin_8570",
+     "zip": "77034"
+    },
+    "tool": "modify_user_address"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "6501071631"
+     ],
+     "new_item_ids": [
+      "2106335193"
+     ],
+     "order_id": "#W1603792",
+     "payment_method_id": "credit_card_5694100"
+    },
+    "tool": "modify_pending_order_items"
+   }
+  ]
+ },
+ "111": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "56e9506a4744bb28e0eb9b2e223d774f327e865ca4a2af5cbbbcf62300b94306",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "1355937109"
+     ],
+     "new_item_ids": [
+      "9949163720"
+     ],
+     "order_id": "#W9810810",
+     "payment_method_id": "gift_card_7252880"
+    },
+    "tool": "modify_pending_order_items"
+   },
+   {
+    "arguments": {
+     "address1": "555 Highland Drive",
+     "address2": "Suite 872",
+     "city": "New York",
+     "country": "USA",
+     "order_id": "#W3730488",
+     "state": "NY",
+     "zip": "10116"
+    },
+    "tool": "modify_pending_order_address"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "2913673670"
+     ],
+     "new_item_ids": [
+      "2216662955"
+     ],
+     "order_id": "#W3730488",
+     "payment_method_id": "gift_card_7252880"
+    },
+    "tool": "modify_pending_order_items"
+   }
+  ]
+ },
+ "112": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "9b81d5fa5f89aaf3a961692ce1665df4c164d697b581a98fdbbf394343c42d2a",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "1355937109"
+     ],
+     "new_item_ids": [
+      "9949163720"
+     ],
+     "order_id": "#W9810810",
+     "payment_method_id": "gift_card_7252880"
+    },
+    "tool": "modify_pending_order_items"
+   },
+   {
+    "arguments": {
+     "address1": "555 Highland Drive",
+     "address2": "Suite 872",
+     "city": "New York",
+     "country": "USA",
+     "order_id": "#W3730488",
+     "state": "NY",
+     "zip": "10116"
+    },
+    "tool": "modify_pending_order_address"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "2913673670"
+     ],
+     "new_item_ids": [
+      "9844888101"
+     ],
+     "order_id": "#W3730488",
+     "payment_method_id": "gift_card_7252880"
+    },
+    "tool": "modify_pending_order_items"
+   }
+  ]
+ },
+ "113": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "3c9188ca0a6bf3f72cf556c8f8f602b253167ed8f6abea9e1cc1896168bec58d",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "order_id": "#W5056519",
+     "reason": "ordered by mistake"
+    },
+    "tool": "cancel_pending_order"
+   },
+   {
+    "arguments": {
+     "order_id": "#W5995614",
+     "reason": "ordered by mistake"
+    },
+    "tool": "cancel_pending_order"
+   }
+  ]
+ },
+ "12": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "f08162ba14d2d3ce9ebe4ebc0fa3cd4bdc2876eaaf9d3411802cdba96ea1f41a",
+  "split": "test",
+  "writes": []
+ },
+ "13": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "18b465cd437323a52db11e04433b5b3b36069471b21462693504b1bcac13bd98",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "4579334072",
+      "6117189161",
+      "4947717507"
+     ],
+     "order_id": "#W5490111",
+     "payment_method_id": "credit_card_3124723"
+    },
+    "tool": "return_delivered_order_items"
+   }
+  ]
+ },
+ "14": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "ff8a168b3906bb3c26b8adf00a26a86440a1d16e991670ae70c9a92688879d37",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "1421289881"
+     ],
+     "order_id": "#W5490111",
+     "payment_method_id": "credit_card_3124723"
+    },
+    "tool": "return_delivered_order_items"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "5796612084"
+     ],
+     "order_id": "#W7387996",
+     "payment_method_id": "paypal_9497703"
+    },
+    "tool": "return_delivered_order_items"
+   }
+  ]
+ },
+ "15": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "d13c16949771263120255bc57fca7fbf896c00c155e62af7495d1f14572bdd53",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "1615379700"
+     ],
+     "new_item_ids": [
+      "3613716226"
+     ],
+     "order_id": "#W5199551",
+     "payment_method_id": "paypal_5364164"
+    },
+    "tool": "modify_pending_order_items"
+   }
+  ]
+ },
+ "16": {
+  "broken": false,
+  "communicate_info": [
+   "8276.23"
+  ],
+  "db_hash": "e98ce0c608485fa3aea15fefe05284708eb4866927685c036ca0324b75465d5f",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "order_id": "#W5199551",
+     "reason": "no longer needed"
+    },
+    "tool": "cancel_pending_order"
+   },
+   {
+    "arguments": {
+     "order_id": "#W8665881",
+     "reason": "no longer needed"
+    },
+    "tool": "cancel_pending_order"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "2554056026"
+     ],
+     "order_id": "#W9389413",
+     "payment_method_id": "paypal_5364164"
+    },
+    "tool": "return_delivered_order_items"
+   }
+  ]
+ },
+ "17": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "f3a1c57c7bdf90bebe1b2bfeed5fc470b6356ea9ab02776d27a9237c05b12b65",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "address1": "123 Elm Street",
+     "address2": "Suite 641",
+     "city": "Austin",
+     "country": "USA",
+     "order_id": "#W8665881",
+     "state": "TX",
+     "zip": "78712"
+    },
+    "tool": "modify_pending_order_address"
+   }
+  ]
+ },
+ "18": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "a23d7fa015d4eaf90b4347aad942daf7936ce27b2798c58609b2eaa80822f934",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "8069050545"
+     ],
+     "new_item_ids": [
+      "1071497737"
+     ],
+     "order_id": "#W2890441",
+     "payment_method_id": "credit_card_1061405"
+    },
+    "tool": "exchange_delivered_order_items"
+   }
+  ]
+ },
+ "19": {
+  "broken": false,
+  "communicate_info": [
+   "54.04",
+   "41.64"
+  ],
+  "db_hash": "662af5c136e6213be27f4788b1bc98c4b92fd85d1370ab9c7fe965340a234598",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "2366567022"
+     ],
+     "order_id": "#W2890441",
+     "payment_method_id": "credit_card_1061405"
+    },
+    "tool": "return_delivered_order_items"
+   }
+  ]
+ },
+ "2": {
+  "broken": false,
+  "communicate_info": [
+   "10"
+  ],
+  "db_hash": "a59bb225130efe762b5a27d6648169994b87d7c710ca3ea5e734959af336b11f",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "4602305039",
+      "4202497723",
+      "9408160950"
+     ],
+     "order_id": "#W2378156",
+     "payment_method_id": "credit_card_9513926"
+    },
+    "tool": "return_delivered_order_items"
+   }
+  ]
+ },
+ "20": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "0d25375e5f16e399c3ad6effacf01477661fb8dbfefcb6731018fdbc227326a7",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "2366567022",
+      "1340995114",
+      "9791469541",
+      "1763705424"
+     ],
+     "new_item_ids": [
+      "4579334072",
+      "1151293680",
+      "4107812777",
+      "2882812427"
+     ],
+     "order_id": "#W9911714",
+     "payment_method_id": "gift_card_4332117"
+    },
+    "tool": "modify_pending_order_items"
+   }
+  ]
+ },
+ "21": {
+  "broken": false,
+  "communicate_info": [
+   "44.08"
+  ],
+  "db_hash": "df464f62aea4344653bfee08fb3be61f6e933127d5e246edd3c234e2a9e87475",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "9791469541",
+      "1340995114"
+     ],
+     "new_item_ids": [
+      "4107812777",
+      "1421289881"
+     ],
+     "order_id": "#W9911714",
+     "payment_method_id": "gift_card_4332117"
+    },
+    "tool": "modify_pending_order_items"
+   }
+  ]
+ },
+ "22": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "5d3006a9eff6d7d257e7f691703b9d8bfbfc43a6d9981954cceab50c48d02f56",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "address1": "101 Highway",
+     "address2": "",
+     "city": "New York",
+     "country": "USA",
+     "state": "NY",
+     "user_id": "ethan_garcia_1261",
+     "zip": "10001"
+    },
+    "tool": "modify_user_address"
+   },
+   {
+    "arguments": {
+     "address1": "101 Highway",
+     "address2": "",
+     "city": "New York",
+     "country": "USA",
+     "order_id": "#W9911714",
+     "state": "NY",
+     "zip": "10001"
+    },
+    "tool": "modify_pending_order_address"
+   },
+   {
+    "arguments": {
+     "address1": "667 Highland Drive",
+     "address2": "Suite 865",
+     "city": "Denver",
+     "country": "USA",
+     "state": "CO",
+     "user_id": "ethan_garcia_1261",
+     "zip": "80280"
+    },
+    "tool": "modify_user_address"
+   }
+  ]
+ },
+ "23": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "42adc050bfdb94077bb07ae6d2dcb3f9f71134169491ca19916b6f3a9c018e98",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "3358616356"
+     ],
+     "new_item_ids": [
+      "8573379326"
+     ],
+     "order_id": "#W3947049",
+     "payment_method_id": "credit_card_7901829"
+    },
+    "tool": "exchange_delivered_order_items"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "6301799585"
+     ],
+     "new_item_ids": [
+      "8926329222"
+     ],
+     "order_id": "#W6876713",
+     "payment_method_id": "credit_card_7901829"
+    },
+    "tool": "exchange_delivered_order_items"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "5946177616"
+     ],
+     "new_item_ids": [
+      "7082455361"
+     ],
+     "order_id": "#W3561391",
+     "payment_method_id": "credit_card_7901829"
+    },
+    "tool": "modify_pending_order_items"
+   }
+  ]
+ },
+ "24": {
+  "broken": false,
+  "communicate_info": [
+   "polyester",
+   "cotton"
+  ],
+  "db_hash": "f08162ba14d2d3ce9ebe4ebc0fa3cd4bdc2876eaaf9d3411802cdba96ea1f41a",
+  "split": "train",
+  "writes": []
+ },
+ "25": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "f08162ba14d2d3ce9ebe4ebc0fa3cd4bdc2876eaaf9d3411802cdba96ea1f41a",
+  "split": "train",
+  "writes": []
+ },
+ "26": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "b4411e9cbb437a9c1a9f648ffcf7d6129eda1d0d78f16e7b4d9b206d78fa1f69",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "7602931732",
+      "9570044148"
+     ],
+     "order_id": "#W5565470",
+     "payment_method_id": "paypal_3024827"
+    },
+    "tool": "return_delivered_order_items"
+   }
+  ]
+ },
+ "27": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "117303fc9f5930af953bea060b2ee2c2f9fe34a0d96cb8872f1740db6e8ed2c1",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "8118291112"
+     ],
+     "new_item_ids": [
+      "8277474082"
+     ],
+     "order_id": "#W7181492",
+     "payment_method_id": "paypal_3024827"
+    },
+    "tool": "exchange_delivered_order_items"
+   }
+  ]
+ },
+ "28": {
+  "broken": false,
+  "communicate_info": [
+   "918.43"
+  ],
+  "db_hash": "a221ad1794da38b9d8d84593d3c02cbcc9f300f9e63a14ba9ad95e32a06f6d5b",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "4293355847"
+     ],
+     "order_id": "#W3792453",
+     "payment_method_id": "paypal_3024827"
+    },
+    "tool": "return_delivered_order_items"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "5753502325",
+      "9851293632"
+     ],
+     "order_id": "#W7181492",
+     "payment_method_id": "paypal_3024827"
+    },
+    "tool": "return_delivered_order_items"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "9570044148",
+      "6857426243"
+     ],
+     "order_id": "#W5565470",
+     "payment_method_id": "paypal_3024827"
+    },
+    "tool": "return_delivered_order_items"
+   }
+  ]
+ },
+ "29": {
+  "broken": false,
+  "communicate_info": [
+   "180.1",
+   "189.57",
+   "208.6"
+  ],
+  "db_hash": "f1ca32fb0f18584403e46a83684dcf50a50448f213e42ae30f3d68aebe5706ae",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "4293355847"
+     ],
+     "new_item_ids": [
+      "8176740019"
+     ],
+     "order_id": "#W3792453",
+     "payment_method_id": "paypal_3024827"
+    },
+    "tool": "exchange_delivered_order_items"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "5753502325"
+     ],
+     "new_item_ids": [
+      "5206946487"
+     ],
+     "order_id": "#W7181492",
+     "payment_method_id": "paypal_3024827"
+    },
+    "tool": "exchange_delivered_order_items"
+   }
+  ]
+ },
+ "3": {
+  "broken": false,
+  "communicate_info": [
+   "10"
+  ],
+  "db_hash": "0d7be183e2cac4632220dbfba9046eb94ca3845d0bf784ac382f326199e56a23",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "8349118980"
+     ],
+     "new_item_ids": [
+      "9647292434"
+     ],
+     "order_id": "#W4776164",
+     "payment_method_id": "credit_card_9513926"
+    },
+    "tool": "modify_pending_order_items"
+   }
+  ]
+ },
+ "30": {
+  "broken": false,
+  "communicate_info": [
+   "746342064230"
+  ],
+  "db_hash": "8cf93f5d9151faaf1d28a10ca967810b67536e3005499f22d38ef6f87fdf9579",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "3788616824"
+     ],
+     "order_id": "#W2692684",
+     "payment_method_id": "gift_card_7711863"
+    },
+    "tool": "return_delivered_order_items"
+   },
+   {
+    "arguments": {
+     "order_id": "#W9373487",
+     "reason": "no longer needed"
+    },
+    "tool": "cancel_pending_order"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "6477915553"
+     ],
+     "order_id": "#W7449508",
+     "payment_method_id": "gift_card_7711863"
+    },
+    "tool": "return_delivered_order_items"
+   }
+  ]
+ },
+ "31": {
+  "broken": false,
+  "communicate_info": [
+   "746342064230"
+  ],
+  "db_hash": "abd054c4385b07611686e165808b225af4127401ae0d0333c0f802b562cee9f0",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "order_id": "#W9373487",
+     "reason": "no longer needed"
+    },
+    "tool": "cancel_pending_order"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "6477915553"
+     ],
+     "order_id": "#W7449508",
+     "payment_method_id": "gift_card_7711863"
+    },
+    "tool": "return_delivered_order_items"
+   }
+  ]
+ },
+ "32": {
+  "broken": false,
+  "communicate_info": [
+   "746342064230"
+  ],
+  "db_hash": "2842b048ed6fffd718d8430cb0924405d125991ddf102a28dc554910810254e1",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "order_id": "#W9373487",
+     "reason": "no longer needed"
+    },
+    "tool": "cancel_pending_order"
+   },
+   {
+    "arguments": {
+     "order_id": "#W5481803",
+     "reason": "no longer needed"
+    },
+    "tool": "cancel_pending_order"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "6477915553"
+     ],
+     "order_id": "#W7449508",
+     "payment_method_id": "gift_card_7711863"
+    },
+    "tool": "return_delivered_order_items"
+   }
+  ]
+ },
+ "33": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "f2b5f0153ed676f0e12f46fcd8016a1a972ac15e0cbc61dd4b4a9e4595443cb8",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "address1": "517 Lakeview Drive",
+     "address2": "Suite 183",
+     "city": "Seattle",
+     "country": "USA",
+     "state": "WA",
+     "user_id": "noah_patel_6952",
+     "zip": "98195"
+    },
+    "tool": "modify_user_address"
+   }
+  ]
+ },
+ "34": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "8703f7b959fa58202344d42e6595e45d95a5a76095b373e4fcb0f83417e7518c",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "address1": "224 Elm Street",
+     "address2": "Suite 491",
+     "city": "New York",
+     "country": "USA",
+     "order_id": "#W1845024",
+     "state": "NY",
+     "zip": "10108"
+    },
+    "tool": "modify_pending_order_address"
+   }
+  ]
+ },
+ "35": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "8d6025ca052e42a1a9a82c494b4c340a21edeb18192dc4e8a50da5cad6a0bc4b",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "6704763132"
+     ],
+     "order_id": "#W8528674",
+     "payment_method_id": "paypal_7664977"
+    },
+    "tool": "return_delivered_order_items"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "1684786391"
+     ],
+     "new_item_ids": [
+      "5052031638"
+     ],
+     "order_id": "#W9672333",
+     "payment_method_id": "paypal_7664977"
+    },
+    "tool": "modify_pending_order_items"
+   }
+  ]
+ },
+ "36": {
+  "broken": false,
+  "communicate_info": [
+   "camera",
+   "481.5"
+  ],
+  "db_hash": "59702fa6eeec7c88b177514355a6794ca2e922f9af47831f28e59dbb90edc051",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "6117189161",
+      "7453605304",
+      "3799046073"
+     ],
+     "new_item_ids": [
+      "6700049080",
+      "5320792178",
+      "3234800602"
+     ],
+     "order_id": "#W9348897",
+     "payment_method_id": "credit_card_8853416"
+    },
+    "tool": "modify_pending_order_items"
+   }
+  ]
+ },
+ "37": {
+  "broken": false,
+  "communicate_info": [
+   "camera",
+   "481.50"
+  ],
+  "db_hash": "59702fa6eeec7c88b177514355a6794ca2e922f9af47831f28e59dbb90edc051",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "6117189161",
+      "7453605304",
+      "3799046073"
+     ],
+     "new_item_ids": [
+      "6700049080",
+      "5320792178",
+      "3234800602"
+     ],
+     "order_id": "#W9348897",
+     "payment_method_id": "credit_card_8853416"
+    },
+    "tool": "modify_pending_order_items"
+   }
+  ]
+ },
+ "38": {
+  "broken": false,
+  "communicate_info": [
+   "camera",
+   "481.50"
+  ],
+  "db_hash": "2a51054004cee951cf9248e811c8c1a6be357f3d249e53dc044cf365427a9813",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "order_id": "#W9348897",
+     "reason": "no longer needed"
+    },
+    "tool": "cancel_pending_order"
+   }
+  ]
+ },
+ "39": {
+  "broken": false,
+  "communicate_info": [
+   "46.66"
+  ],
+  "db_hash": "340ad4d04d613b9037dac02e9326a2cbdc7aa3bcf9444f57251a5ab6b34c2e04",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "address1": "157 Oak Street",
+     "address2": "Suite 258",
+     "city": "Phoenix",
+     "country": "USA",
+     "state": "AZ",
+     "user_id": "fatima_taylor_3452",
+     "zip": "85033"
+    },
+    "tool": "modify_user_address"
+   }
+  ]
+ },
+ "4": {
+  "broken": false,
+  "communicate_info": [
+   "10"
+  ],
+  "db_hash": "b00516835448675524af8c2453af8b775e88f473e2cec08ac3d372acddf06b60",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "3799046073"
+     ],
+     "new_item_ids": [
+      "9647292434"
+     ],
+     "order_id": "#W6247578",
+     "payment_method_id": "credit_card_9513926"
+    },
+    "tool": "modify_pending_order_items"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "8349118980"
+     ],
+     "new_item_ids": [
+      "9647292434"
+     ],
+     "order_id": "#W4776164",
+     "payment_method_id": "credit_card_9513926"
+    },
+    "tool": "modify_pending_order_items"
+   }
+  ]
+ },
+ "40": {
+  "broken": false,
+  "communicate_info": [
+   "60",
+   "mastercard"
+  ],
+  "db_hash": "d384c3d931dc1d60b0635b9342667f88374ee2daa2de7ca7a8bdcf6bd579492c",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "order_id": "#W4923227",
+     "payment_method_id": "credit_card_8897086"
+    },
+    "tool": "modify_pending_order_payment"
+   }
+  ]
+ },
+ "41": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "84a66f4b425fa579abce7faa240d1339d4c253d407de64f407dc7e2a99ee575b",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "address1": "445 Maple Drive",
+     "address2": "Suite 394",
+     "city": "Fort Worth",
+     "country": "USA",
+     "order_id": "#W9583042",
+     "state": "TX",
+     "zip": "76165"
+    },
+    "tool": "modify_pending_order_address"
+   },
+   {
+    "arguments": {
+     "address1": "445 Maple Drive",
+     "address2": "Suite 394",
+     "city": "Fort Worth",
+     "country": "USA",
+     "order_id": "#W4082615",
+     "state": "TX",
+     "zip": "76165"
+    },
+    "tool": "modify_pending_order_address"
+   },
+   {
+    "arguments": {
+     "address1": "445 Maple Drive",
+     "address2": "Suite 394",
+     "city": "Fort Worth",
+     "country": "USA",
+     "state": "TX",
+     "user_id": "mei_patel_7272",
+     "zip": "76165"
+    },
+    "tool": "modify_user_address"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "9779102705"
+     ],
+     "new_item_ids": [
+      "1096508426"
+     ],
+     "order_id": "#W4082615",
+     "payment_method_id": "paypal_4768213"
+    },
+    "tool": "modify_pending_order_items"
+   }
+  ]
+ },
+ "42": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "84a66f4b425fa579abce7faa240d1339d4c253d407de64f407dc7e2a99ee575b",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "address1": "445 Maple Drive",
+     "address2": "Suite 394",
+     "city": "Fort Worth",
+     "country": "USA",
+     "order_id": "#W9583042",
+     "state": "TX",
+     "zip": "76165"
+    },
+    "tool": "modify_pending_order_address"
+   },
+   {
+    "arguments": {
+     "address1": "445 Maple Drive",
+     "address2": "Suite 394",
+     "city": "Fort Worth",
+     "country": "USA",
+     "order_id": "#W4082615",
+     "state": "TX",
+     "zip": "76165"
+    },
+    "tool": "modify_pending_order_address"
+   },
+   {
+    "arguments": {
+     "address1": "445 Maple Drive",
+     "address2": "Suite 394",
+     "city": "Fort Worth",
+     "country": "USA",
+     "state": "TX",
+     "user_id": "mei_patel_7272",
+     "zip": "76165"
+    },
+    "tool": "modify_user_address"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "9779102705"
+     ],
+     "new_item_ids": [
+      "1096508426"
+     ],
+     "order_id": "#W4082615",
+     "payment_method_id": "paypal_4768213"
+    },
+    "tool": "modify_pending_order_items"
+   }
+  ]
+ },
+ "43": {
+  "broken": false,
+  "communicate_info": [
+   "840887978435",
+   "943 Maple Drive",
+   "Suite 356",
+   "Chicago",
+   "IL",
+   "60621",
+   "64GB"
+  ],
+  "db_hash": "1951b0e0b3a4db886cfde97476fc2742d0408edfb57cb67181eeb3e7461beb90",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "address1": "943 Maple Drive",
+     "address2": "Suite 356",
+     "city": "Chicago",
+     "country": "USA",
+     "state": "IL",
+     "user_id": "lucas_santos_6600",
+     "zip": "60621"
+    },
+    "tool": "modify_user_address"
+   }
+  ]
+ },
+ "44": {
+  "broken": false,
+  "communicate_info": [
+   "17.99"
+  ],
+  "db_hash": "0170a28748cef4324fa8670edd94e33b2a62bdfc96229b5b364969606d070070",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "9190635437"
+     ],
+     "new_item_ids": [
+      "5320792178"
+     ],
+     "order_id": "#W9300146",
+     "payment_method_id": "gift_card_7245904"
+    },
+    "tool": "modify_pending_order_items"
+   }
+  ]
+ },
+ "45": {
+  "broken": false,
+  "communicate_info": [
+   "9.89"
+  ],
+  "db_hash": "6b0ce853d781502e45a8b308503cc9f1d0594facfc69f3546b5605a8e5155ecf",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "6259501109"
+     ],
+     "new_item_ids": [
+      "7958300294"
+     ],
+     "order_id": "#W9502127",
+     "payment_method_id": "paypal_2433177"
+    },
+    "tool": "exchange_delivered_order_items"
+   }
+  ]
+ },
+ "46": {
+  "broken": false,
+  "communicate_info": [
+   "1126.04",
+   "1497.65"
+  ],
+  "db_hash": "db5df6a9078f84dbbd97b16e1a87ef8ca6456becf8b222106fa21909296b171b",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "6259501109",
+      "9534205511"
+     ],
+     "order_id": "#W9502127",
+     "payment_method_id": "paypal_2433177"
+    },
+    "tool": "return_delivered_order_items"
+   }
+  ]
+ },
+ "47": {
+  "broken": false,
+  "communicate_info": [
+   "1095.55",
+   "1528.14"
+  ],
+  "db_hash": "50e1264ef49c774337ba1838778ea10f66d4aa79051a01d6cc2f91f518fa92a0",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "2872451762",
+      "9534205511"
+     ],
+     "order_id": "#W9502127",
+     "payment_method_id": "paypal_2433177"
+    },
+    "tool": "return_delivered_order_items"
+   }
+  ]
+ },
+ "48": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "02183fbb71eb7d840f1394509e8bf3487a87454189f00766866bb96aa9427fc3",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "9534205511"
+     ],
+     "order_id": "#W9502127",
+     "payment_method_id": "paypal_2433177"
+    },
+    "tool": "return_delivered_order_items"
+   }
+  ]
+ },
+ "49": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "a22aa4584ce85e626cd3e48fbbc8b53e530a368d02bf29693e30bb6475d2206e",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "2757705742"
+     ],
+     "new_item_ids": [
+      "1646531091"
+     ],
+     "order_id": "#W3470184",
+     "payment_method_id": "gift_card_7245904"
+    },
+    "tool": "exchange_delivered_order_items"
+   }
+  ]
+ },
+ "5": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "283c55c10933b86bf9fb02809aec36f6840692ce4b9293a1384798f90c89c090",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "8538875209"
+     ],
+     "order_id": "#W6390527",
+     "payment_method_id": "paypal_7644869"
+    },
+    "tool": "return_delivered_order_items"
+   }
+  ]
+ },
+ "50": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "f08162ba14d2d3ce9ebe4ebc0fa3cd4bdc2876eaaf9d3411802cdba96ea1f41a",
+  "split": "train",
+  "writes": []
+ },
+ "51": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "f072a254e6ac4fa4a26403ccfd573c1e3a2f29638c71527eac052ff9379f6512",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "5996159312"
+     ],
+     "order_id": "#W4689314",
+     "payment_method_id": "credit_card_8105988"
+    },
+    "tool": "return_delivered_order_items"
+   }
+  ]
+ },
+ "52": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "121423b2a468a9b5a03c2128615e7ce537bdd9fa3ac718b259b480f376f6e737",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "5996159312"
+     ],
+     "new_item_ids": [
+      "9228757377"
+     ],
+     "order_id": "#W4689314",
+     "payment_method_id": "paypal_8194385"
+    },
+    "tool": "exchange_delivered_order_items"
+   }
+  ]
+ },
+ "53": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "e981715ef5e9ef5a775213aaa42819a85b438c7035424daf0e583c61c7acb203",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "7758198585"
+     ],
+     "order_id": "#W3916020",
+     "payment_method_id": "credit_card_8105988"
+    },
+    "tool": "return_delivered_order_items"
+   }
+  ]
+ },
+ "54": {
+  "broken": false,
+  "communicate_info": [
+   "3646.68"
+  ],
+  "db_hash": "d55008e0d4c72c40894ebd54095e58715e84d75441a33bc003a7056fa49f25f3",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "order_id": "#W4836353",
+     "reason": "no longer needed"
+    },
+    "tool": "cancel_pending_order"
+   },
+   {
+    "arguments": {
+     "order_id": "#W7342738",
+     "reason": "no longer needed"
+    },
+    "tool": "cancel_pending_order"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "5669664287",
+      "4900990404",
+      "9862136885",
+      "6777246137"
+     ],
+     "order_id": "#W4597054",
+     "payment_method_id": "gift_card_3491931"
+    },
+    "tool": "return_delivered_order_items"
+   }
+  ]
+ },
+ "55": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "4ba49dadaf22e828196758b8ccce2211433eb464362dc07577f4507537118542",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "order_id": "#W4836353",
+     "reason": "no longer needed"
+    },
+    "tool": "cancel_pending_order"
+   },
+   {
+    "arguments": {
+     "order_id": "#W7342738",
+     "reason": "no longer needed"
+    },
+    "tool": "cancel_pending_order"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "5669664287",
+      "4900990404",
+      "9862136885",
+      "6777246137"
+     ],
+     "order_id": "#W4597054",
+     "payment_method_id": "gift_card_3491931"
+    },
+    "tool": "return_delivered_order_items"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "8277474082"
+     ],
+     "order_id": "#W7773202",
+     "payment_method_id": "gift_card_3491931"
+    },
+    "tool": "return_delivered_order_items"
+   }
+  ]
+ },
+ "56": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "8b1ec063a99746e7ebe94be36011c9befcd61e0a76973c1d6e2130962565a633",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "8302289002"
+     ],
+     "new_item_ids": [
+      "9534205511"
+     ],
+     "order_id": "#W4284542",
+     "payment_method_id": "gift_card_9368765"
+    },
+    "tool": "modify_pending_order_items"
+   }
+  ]
+ },
+ "57": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "f08162ba14d2d3ce9ebe4ebc0fa3cd4bdc2876eaaf9d3411802cdba96ea1f41a",
+  "split": "train",
+  "writes": []
+ },
+ "58": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "0affe8a38a68d7167f10b7ecc71fd753b51a250d7786be40583ffcea0009e88a",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "7441167885",
+      "3478699712"
+     ],
+     "new_item_ids": [
+      "3815173328",
+      "6017636844"
+     ],
+     "order_id": "#W5838674",
+     "payment_method_id": "gift_card_9368765"
+    },
+    "tool": "exchange_delivered_order_items"
+   }
+  ]
+ },
+ "59": {
+  "broken": false,
+  "communicate_info": [
+   "164.28",
+   "625.60"
+  ],
+  "db_hash": "8a3d92a16fb0c6e852addbcb9060291581355ea7d4ca2282a67ec76ed9ad8951",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "order_id": "#W8268610",
+     "reason": "no longer needed"
+    },
+    "tool": "cancel_pending_order"
+   },
+   {
+    "arguments": {
+     "address1": "1234 Elm St",
+     "address2": "",
+     "city": "Springfield",
+     "country": "USA",
+     "order_id": "#W2702727",
+     "state": "IL",
+     "zip": "62701"
+    },
+    "tool": "modify_pending_order_address"
+   }
+  ]
+ },
+ "6": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "490c90c52241866ab7bd1094f8b958c45527ce70942187fc3f896176090eefab",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "8384507844"
+     ],
+     "new_item_ids": [
+      "7453605304"
+     ],
+     "order_id": "#W6390527",
+     "payment_method_id": "paypal_7644869"
+    },
+    "tool": "exchange_delivered_order_items"
+   }
+  ]
+ },
+ "60": {
+  "broken": false,
+  "communicate_info": [
+   "242.92"
+  ],
+  "db_hash": "96d76e7f9142d529c169d95a3cd7148f2642681936fc52a0d4d9f20b6a19551d",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "3694871183"
+     ],
+     "new_item_ids": [
+      "6077640618"
+     ],
+     "order_id": "#W5061109",
+     "payment_method_id": "paypal_3742148"
+    },
+    "tool": "modify_pending_order_items"
+   }
+  ]
+ },
+ "61": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "fc8a0b007d620688f86ea5759ec80afb1cae2ce0da021ee8ee8c17926a498fdc",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "3694871183"
+     ],
+     "new_item_ids": [
+      "8555936349"
+     ],
+     "order_id": "#W5061109",
+     "payment_method_id": "paypal_3742148"
+    },
+    "tool": "modify_pending_order_items"
+   }
+  ]
+ },
+ "62": {
+  "broken": false,
+  "communicate_info": [
+   "302.67",
+   "20 hours"
+  ],
+  "db_hash": "f08162ba14d2d3ce9ebe4ebc0fa3cd4bdc2876eaaf9d3411802cdba96ea1f41a",
+  "split": "test",
+  "writes": []
+ },
+ "63": {
+  "broken": false,
+  "communicate_info": [
+   "302.67",
+   "20 hours",
+   "1288.65"
+  ],
+  "db_hash": "09f08176adf6dafb76603af5fec81487de03e5b2fff4991fde3819edda3ee356",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "3254583681"
+     ],
+     "new_item_ids": [
+      "2635605237"
+     ],
+     "order_id": "#W5061109",
+     "payment_method_id": "paypal_3742148"
+    },
+    "tool": "modify_pending_order_items"
+   }
+  ]
+ },
+ "64": {
+  "broken": true,
+  "communicate_info": [],
+  "db_hash": "bb5b2ca5a81018ae0decc81b5c232a7845b2f9730cb747209f04098cc8400058",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "1810466394"
+     ],
+     "new_item_ids": [
+      "6700049080"
+     ],
+     "order_id": "#W7464385",
+     "payment_method_id": "paypal_1261484"
+    },
+    "tool": "modify_pending_order_items"
+   }
+  ]
+ },
+ "65": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "f08162ba14d2d3ce9ebe4ebc0fa3cd4bdc2876eaaf9d3411802cdba96ea1f41a",
+  "split": "test",
+  "writes": []
+ },
+ "66": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "b2f2520ceddaf245ace6a9e26a07704e6afb5bc9dbf577d8196b61b7ffcb5cc9",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "order_id": "#W3361211",
+     "reason": "no longer needed"
+    },
+    "tool": "cancel_pending_order"
+   }
+  ]
+ },
+ "67": {
+  "broken": false,
+  "communicate_info": [
+   "829.43"
+  ],
+  "db_hash": "f08162ba14d2d3ce9ebe4ebc0fa3cd4bdc2876eaaf9d3411802cdba96ea1f41a",
+  "split": "train",
+  "writes": []
+ },
+ "68": {
+  "broken": false,
+  "communicate_info": [
+   "829.43"
+  ],
+  "db_hash": "f08162ba14d2d3ce9ebe4ebc0fa3cd4bdc2876eaaf9d3411802cdba96ea1f41a",
+  "split": "test",
+  "writes": []
+ },
+ "69": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "5853838481c2260d89695fdda4426d1d53debece3b1e77bbb190782a4525b85b",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "order_id": "#W2417020",
+     "reason": "no longer needed"
+    },
+    "tool": "cancel_pending_order"
+   }
+  ]
+ },
+ "7": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "8c16ff95969841ff2b19e7877b205708d6ff420f65dcf7df1ae8aaf1770292fb",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "8384507844"
+     ],
+     "new_item_ids": [
+      "1569765161"
+     ],
+     "order_id": "#W6390527",
+     "payment_method_id": "paypal_7644869"
+    },
+    "tool": "exchange_delivered_order_items"
+   }
+  ]
+ },
+ "70": {
+  "broken": false,
+  "communicate_info": [
+   "22.55"
+  ],
+  "db_hash": "e5a73fcad7356887f39125ad2ea1c31931970e94cdffd2684329a31dc0317245",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "3358616356"
+     ],
+     "new_item_ids": [
+      "9013366374"
+     ],
+     "order_id": "#W3947049",
+     "payment_method_id": "credit_card_7901829"
+    },
+    "tool": "exchange_delivered_order_items"
+   }
+  ]
+ },
+ "71": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "b8879edb3044ba870603d3d44f443f400654e7132da2db0aba977f3efa3c97f8",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "address1": "159 Hickory Lane",
+     "address2": "Suite 995",
+     "city": "Charlotte",
+     "country": "USA",
+     "order_id": "#W5270061",
+     "state": "NC",
+     "zip": "28243"
+    },
+    "tool": "modify_pending_order_address"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "2492465580"
+     ],
+     "new_item_ids": [
+      "5917587651"
+     ],
+     "order_id": "#W5270061",
+     "payment_method_id": "paypal_7729105"
+    },
+    "tool": "modify_pending_order_items"
+   }
+  ]
+ },
+ "72": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "b8879edb3044ba870603d3d44f443f400654e7132da2db0aba977f3efa3c97f8",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "address1": "159 Hickory Lane",
+     "address2": "Suite 995",
+     "city": "Charlotte",
+     "country": "USA",
+     "order_id": "#W5270061",
+     "state": "NC",
+     "zip": "28243"
+    },
+    "tool": "modify_pending_order_address"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "2492465580"
+     ],
+     "new_item_ids": [
+      "5917587651"
+     ],
+     "order_id": "#W5270061",
+     "payment_method_id": "paypal_7729105"
+    },
+    "tool": "modify_pending_order_items"
+   }
+  ]
+ },
+ "73": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "be70d84b37bea990274d7fa114904b532059d68939ef4a2152f819c197f37a9c",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "7228247242",
+      "2698416822",
+      "8098621301",
+      "3320557165"
+     ],
+     "order_id": "#W5272531",
+     "payment_method_id": "credit_card_6824399"
+    },
+    "tool": "return_delivered_order_items"
+   }
+  ]
+ },
+ "74": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "53598e222c7ec171d101feb5f17e52deee81d302d178672a280757e5d2fb2d01",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "order_id": "#W3189752",
+     "reason": "no longer needed"
+    },
+    "tool": "cancel_pending_order"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "3334537816"
+     ],
+     "new_item_ids": [
+      "3265035808"
+     ],
+     "order_id": "#W5166363",
+     "payment_method_id": "credit_card_4466831"
+    },
+    "tool": "modify_pending_order_items"
+   }
+  ]
+ },
+ "75": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "0215259bbbb9918dda3e96c096e88873a8021aecce83bacfe124b898bf5b88df",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "8555936349"
+     ],
+     "new_item_ids": [
+      "4063058357"
+     ],
+     "order_id": "#W6908222",
+     "payment_method_id": "paypal_4518393"
+    },
+    "tool": "exchange_delivered_order_items"
+   }
+  ]
+ },
+ "76": {
+  "broken": false,
+  "communicate_info": [
+   "1939.05"
+  ],
+  "db_hash": "f360962ab07ab9f8dfd74e3241e75b252d83c30b222583357d7ecc8079785c75",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "order_id": "#W8367380",
+     "reason": "ordered by mistake"
+    },
+    "tool": "cancel_pending_order"
+   },
+   {
+    "arguments": {
+     "order_id": "#W1242543",
+     "reason": "no longer needed"
+    },
+    "tool": "cancel_pending_order"
+   }
+  ]
+ },
+ "77": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "93aa8d17c41796fdbc62828399f4ea62851b466079fe660159e2b76870b16619",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "5081446110"
+     ],
+     "new_item_ids": [
+      "3399869890"
+     ],
+     "order_id": "#W1671835",
+     "payment_method_id": "paypal_6918118"
+    },
+    "tool": "exchange_delivered_order_items"
+   }
+  ]
+ },
+ "78": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "cb878bdb1c9f079237b2caab805bca7fa42697e6370df0fb798d543a7ed7eed6",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "address1": "380 Maple Drive",
+     "address2": "Suite 960",
+     "city": "San Diego",
+     "country": "USA",
+     "order_id": "#W5056519",
+     "state": "CA",
+     "zip": "92101"
+    },
+    "tool": "modify_pending_order_address"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "7902309762"
+     ],
+     "new_item_ids": [
+      "1573035764"
+     ],
+     "order_id": "#W5056519",
+     "payment_method_id": "credit_card_3095586"
+    },
+    "tool": "modify_pending_order_items"
+   },
+   {
+    "arguments": {
+     "order_id": "#W5995614",
+     "reason": "ordered by mistake"
+    },
+    "tool": "cancel_pending_order"
+   }
+  ]
+ },
+ "79": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "d3e576937adb4126f8832c6ab03132ec62c91c8a1b53cf5087c2a41d771f993c",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "3453331371"
+     ],
+     "new_item_ids": [
+      "2439754078"
+     ],
+     "order_id": "#W8661412",
+     "payment_method_id": "credit_card_7239357"
+    },
+    "tool": "modify_pending_order_items"
+   }
+  ]
+ },
+ "8": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "1db142dbbdb5e7444d1819e7146c28f65e2382dca613695e2a932be975a60d6c",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "8384507844"
+     ],
+     "new_item_ids": [
+      "9083642334"
+     ],
+     "order_id": "#W6390527",
+     "payment_method_id": "paypal_7644869"
+    },
+    "tool": "exchange_delivered_order_items"
+   }
+  ]
+ },
+ "80": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "19fb322250f4174ae1718e9463eb24223acdd443312b8415f561054a856bb493",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "5047954489"
+     ],
+     "new_item_ids": [
+      "9354168549"
+     ],
+     "order_id": "#W7209932",
+     "payment_method_id": "gift_card_2611937"
+    },
+    "tool": "exchange_delivered_order_items"
+   }
+  ]
+ },
+ "81": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "e790e045919f4aaa05e012612a4b7e3132e20f7f059a76f4bb0f4e138ee10fe5",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "order_id": "#W3289292",
+     "reason": "no longer needed"
+    },
+    "tool": "cancel_pending_order"
+   },
+   {
+    "arguments": {
+     "order_id": "#W9722559",
+     "reason": "no longer needed"
+    },
+    "tool": "cancel_pending_order"
+   }
+  ]
+ },
+ "82": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "fff55f8052e44be0f79558d59b30079be301cd0cb8cb7a7c7e5a5d01be7623c7",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "5952720925",
+      "9973034634",
+      "7381052709",
+      "6065192424"
+     ],
+     "order_id": "#W9571698",
+     "payment_method_id": "gift_card_7250692"
+    },
+    "tool": "return_delivered_order_items"
+   }
+  ]
+ },
+ "83": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "1a6d7dd413f9dce621c5decc51ca1b520908c7863ed231cb7b231d78373d6a71",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "6065192424"
+     ],
+     "order_id": "#W9571698",
+     "payment_method_id": "gift_card_7250692"
+    },
+    "tool": "return_delivered_order_items"
+   }
+  ]
+ },
+ "84": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "1a6d7dd413f9dce621c5decc51ca1b520908c7863ed231cb7b231d78373d6a71",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "6065192424"
+     ],
+     "order_id": "#W9571698",
+     "payment_method_id": "gift_card_7250692"
+    },
+    "tool": "return_delivered_order_items"
+   }
+  ]
+ },
+ "85": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "e8c48bb33c29b50f2aa1c1b62178530ebf6c2b98fcad8089f01681edde04cb44",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "9385662952"
+     ],
+     "new_item_ids": [
+      "8733974883"
+     ],
+     "order_id": "#W2466703",
+     "payment_method_id": "paypal_7529813"
+    },
+    "tool": "modify_pending_order_items"
+   }
+  ]
+ },
+ "86": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "3300ca1d72373855b7599cec32b3f915f48e3722ca9303119b126caae498c16a",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "9385662952"
+     ],
+     "new_item_ids": [
+      "8733974883"
+     ],
+     "order_id": "#W2466703",
+     "payment_method_id": "paypal_7529813"
+    },
+    "tool": "modify_pending_order_items"
+   },
+   {
+    "arguments": {
+     "address1": "565 Maple Drive",
+     "address2": "Suite 501",
+     "city": "Washington",
+     "country": "USA",
+     "state": "DC",
+     "user_id": "yusuf_hernandez_6785",
+     "zip": "20307"
+    },
+    "tool": "modify_user_address"
+   }
+  ]
+ },
+ "87": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "4e5f37a47e1bfe301e53e30a23a82107710f75b1871726b72224abb53181ca96",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "address1": "565 Maple Drive",
+     "address2": "Suite 501",
+     "city": "Washington",
+     "country": "USA",
+     "order_id": "#W2166301",
+     "state": "DC",
+     "zip": "20307"
+    },
+    "tool": "modify_pending_order_address"
+   },
+   {
+    "arguments": {
+     "address1": "565 Maple Drive",
+     "address2": "Suite 501",
+     "city": "Washington",
+     "country": "USA",
+     "order_id": "#W2466703",
+     "state": "DC",
+     "zip": "20307"
+    },
+    "tool": "modify_pending_order_address"
+   },
+   {
+    "arguments": {
+     "address1": "565 Maple Drive",
+     "address2": "Suite 501",
+     "city": "Washington",
+     "country": "USA",
+     "order_id": "#W6832752",
+     "state": "DC",
+     "zip": "20307"
+    },
+    "tool": "modify_pending_order_address"
+   },
+   {
+    "arguments": {
+     "address1": "565 Maple Drive",
+     "address2": "Suite 501",
+     "city": "Washington",
+     "country": "USA",
+     "state": "DC",
+     "user_id": "yusuf_hernandez_6785",
+     "zip": "20307"
+    },
+    "tool": "modify_user_address"
+   }
+  ]
+ },
+ "88": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "6acbffcef4553270cdf35bc35155368cda91742425a22c78518b7fc9ed824184",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "order_id": "#W8835847",
+     "reason": "ordered by mistake"
+    },
+    "tool": "cancel_pending_order"
+   }
+  ]
+ },
+ "89": {
+  "broken": false,
+  "communicate_info": [
+   "226.11",
+   "tactile",
+   "white",
+   "full"
+  ],
+  "db_hash": "82751848c5db64236fe4f10c0390d0ae3d8d41a5bd7f92c7bae3d5828beb7ebf",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "9690244451"
+     ],
+     "order_id": "#W4680753",
+     "payment_method_id": "paypal_2417743"
+    },
+    "tool": "return_delivered_order_items"
+   }
+  ]
+ },
+ "9": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "101afcdc9693134b4d1ff7ddf2217b971adc64c9f03afdbf8cb1331ca87fbfd9",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "8384507844"
+     ],
+     "new_item_ids": [
+      "7624783998"
+     ],
+     "order_id": "#W6390527",
+     "payment_method_id": "paypal_7644869"
+    },
+    "tool": "exchange_delivered_order_items"
+   }
+  ]
+ },
+ "90": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "04e202526284bfadacdd63254aed5882a89a2ee9c389211f2a6287a4cfab5982",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "order_id": "#W9284598",
+     "reason": "ordered by mistake"
+    },
+    "tool": "cancel_pending_order"
+   }
+  ]
+ },
+ "91": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "12fcdd9d7e052436a8f13d142637b69f04a5a83afbe2b58ad062cd4fee1bcfdd",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "4545791457",
+      "3098764622",
+      "1631806422"
+     ],
+     "order_id": "#W7553978",
+     "payment_method_id": "credit_card_5902940"
+    },
+    "tool": "return_delivered_order_items"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "9494281769"
+     ],
+     "new_item_ids": [
+      "7609274509"
+     ],
+     "order_id": "#W3239882",
+     "payment_method_id": "credit_card_5902940"
+    },
+    "tool": "exchange_delivered_order_items"
+   }
+  ]
+ },
+ "92": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "01c3078c34d388a9e2139fd64ca9c78461627c0dda955299ede3fe64a5bb53c0",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "4545791457",
+      "3098764622",
+      "1631806422"
+     ],
+     "order_id": "#W7553978",
+     "payment_method_id": "credit_card_5902940"
+    },
+    "tool": "return_delivered_order_items"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "9494281769"
+     ],
+     "order_id": "#W3239882",
+     "payment_method_id": "credit_card_5902940"
+    },
+    "tool": "return_delivered_order_items"
+   }
+  ]
+ },
+ "93": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "055e8454c71fd3f05b8e0c4f74360882aa69298664bc601032c517fc14b31555",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "2216662955"
+     ],
+     "new_item_ids": [
+      "9844888101"
+     ],
+     "order_id": "#W4073673",
+     "payment_method_id": "credit_card_3677959"
+    },
+    "tool": "exchange_delivered_order_items"
+   }
+  ]
+ },
+ "94": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "8b6c93f82d07796c78d9ca804370f749941fc2f5f42a5ed5d11f16631cc2a6d1",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "3478699712"
+     ],
+     "new_item_ids": [
+      "9844888101"
+     ],
+     "order_id": "#W2905754",
+     "payment_method_id": "credit_card_3677959"
+    },
+    "tool": "exchange_delivered_order_items"
+   }
+  ]
+ },
+ "95": {
+  "broken": false,
+  "communicate_info": [
+   "167.87",
+   "60.78",
+   "107.09"
+  ],
+  "db_hash": "73fb33e527224544cbe3a64d8dc8e6902c92ee0f86e11cf20b7b4a44391a1088",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "3478699712"
+     ],
+     "new_item_ids": [
+      "9844888101"
+     ],
+     "order_id": "#W2905754",
+     "payment_method_id": "credit_card_3677959"
+    },
+    "tool": "exchange_delivered_order_items"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "2216662955"
+     ],
+     "new_item_ids": [
+      "9844888101"
+     ],
+     "order_id": "#W4073673",
+     "payment_method_id": "credit_card_3677959"
+    },
+    "tool": "exchange_delivered_order_items"
+   }
+  ]
+ },
+ "96": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "a5923b0a26e8f80dbfa9f98c319721b0a4e6c8aae10b7532f01fde5ce36bf378",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "address1": "476 Maple Drive",
+     "address2": "Suite 432",
+     "city": "New York",
+     "country": "USA",
+     "order_id": "#W6750959",
+     "state": "NY",
+     "zip": "10093"
+    },
+    "tool": "modify_pending_order_address"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "3254583681"
+     ],
+     "new_item_ids": [
+      "9440686670"
+     ],
+     "order_id": "#W6750959",
+     "payment_method_id": "paypal_8080730"
+    },
+    "tool": "modify_pending_order_items"
+   }
+  ]
+ },
+ "97": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "a5923b0a26e8f80dbfa9f98c319721b0a4e6c8aae10b7532f01fde5ce36bf378",
+  "split": "test",
+  "writes": [
+   {
+    "arguments": {
+     "address1": "476 Maple Drive",
+     "address2": "Suite 432",
+     "city": "New York",
+     "country": "USA",
+     "order_id": "#W6750959",
+     "state": "NY",
+     "zip": "10093"
+    },
+    "tool": "modify_pending_order_address"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "3254583681"
+     ],
+     "new_item_ids": [
+      "9440686670"
+     ],
+     "order_id": "#W6750959",
+     "payment_method_id": "paypal_8080730"
+    },
+    "tool": "modify_pending_order_items"
+   }
+  ]
+ },
+ "98": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "a54f65771e4c969d1321a9e0737b1711b52c0b4c1b922d862e16a513409e0d2f",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "5996159312"
+     ],
+     "new_item_ids": [
+      "8363011723"
+     ],
+     "order_id": "#W4689314",
+     "payment_method_id": "credit_card_8105988"
+    },
+    "tool": "exchange_delivered_order_items"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "7758198585",
+      "4068787148"
+     ],
+     "new_item_ids": [
+      "5606522780",
+      "6245746168"
+     ],
+     "order_id": "#W3916020",
+     "payment_method_id": "credit_card_8105988"
+    },
+    "tool": "exchange_delivered_order_items"
+   },
+   {
+    "arguments": {
+     "order_id": "#W8855135",
+     "reason": "no longer needed"
+    },
+    "tool": "cancel_pending_order"
+   }
+  ]
+ },
+ "99": {
+  "broken": false,
+  "communicate_info": [],
+  "db_hash": "50bcf4b63390d578de428faca1b09b958acbe149ffd88b595703122e2abd9fd0",
+  "split": "train",
+  "writes": [
+   {
+    "arguments": {
+     "item_ids": [
+      "5996159312"
+     ],
+     "new_item_ids": [
+      "8363011723"
+     ],
+     "order_id": "#W4689314",
+     "payment_method_id": "credit_card_3951670"
+    },
+    "tool": "exchange_delivered_order_items"
+   },
+   {
+    "arguments": {
+     "item_ids": [
+      "7758198585",
+      "4068787148"
+     ],
+     "new_item_ids": [
+      "5606522780",
+      "5546244844"
+     ],
+     "order_id": "#W3916020",
+     "payment_method_id": "credit_card_3951670"
+    },
+    "tool": "exchange_delivered_order_items"
+   }
+  ]
+ }
+}
