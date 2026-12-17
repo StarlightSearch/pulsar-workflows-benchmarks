@@ -4,8 +4,10 @@
 <text x="64" y="56" font-size="13" fill="#666666">A ticket passes when the store database ends up identical to the gold answer. Model: GPT-6.1 Terra.</text>
 <rect x="64" y="76" width="12" height="12" rx="3" fill="#257de0"/>
 <text x="82" y="86" font-size="13" fill="#666666">Baseline (no procedure)</text>
-<rect x="276.20000000000005" y="76" width="12" height="12" rx="3" fill="#f47230"/>
-<text x="294.20000000000005" y="86" font-size="13" fill="#666666">Pulsar Workflows</text>
+<rect x="267.0" y="76" width="12" height="12" rx="3" fill="#00b894"/>
+<text x="285.0" y="86" font-size="13" fill="#666666">Baseline + confirmation rule</text>
+<rect x="505.0" y="76" width="12" height="12" rx="3" fill="#f47230"/>
+<text x="523.0" y="86" font-size="13" fill="#666666">Pulsar Workflows</text>
 <line x1="64" x2="736" y1="376.0" y2="376.0" stroke="#c2c2c2" stroke-width="1"/>
 <text x="56" y="380.0" font-size="12" fill="#666666" text-anchor="end">0%</text>
 <line x1="64" x2="736" y1="311.0" y2="311.0" stroke="#e7e7e7" stroke-width="1"/>
@@ -16,26 +18,34 @@
 <text x="56" y="185.0" font-size="12" fill="#666666" text-anchor="end">75%</text>
 <line x1="64" x2="736" y1="116.0" y2="116.0" stroke="#e7e7e7" stroke-width="1"/>
 <text x="56" y="120.0" font-size="12" fill="#666666" text-anchor="end">100%</text>
-<path d="M101.0,376.0 V353.3 Q101.0,349.3 105.0,349.3 H143.0 Q147.0,349.3 147.0,353.3 V376.0 Z" fill="#257de0"><title>Baseline (no procedure), All tickets: 4 of 39</title></path>
-<text x="124.0" y="341.3" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">4/39</text>
-<path d="M149.0,376.0 V153.3 Q149.0,149.3 153.0,149.3 H191.0 Q195.0,149.3 195.0,153.3 V376.0 Z" fill="#f47230"><title>Pulsar Workflows, All tickets: 34 of 39</title></path>
-<text x="172.0" y="141.3" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">34/39</text>
+<path d="M89.0,376.0 V353.3 Q89.0,349.3 93.0,349.3 H123.0 Q127.0,349.3 127.0,353.3 V376.0 Z" fill="#257de0"><title>Baseline (no procedure), All tickets: 4 of 39</title></path>
+<text x="108.0" y="341.3" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">4/39</text>
+<path d="M129.0,376.0 V266.7 Q129.0,262.7 133.0,262.7 H163.0 Q167.0,262.7 167.0,266.7 V376.0 Z" fill="#00b894"><title>Baseline + confirmation rule, All tickets: 17 of 39</title></path>
+<text x="148.0" y="254.7" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">17/39</text>
+<path d="M169.0,376.0 V153.3 Q169.0,149.3 173.0,149.3 H203.0 Q207.0,149.3 207.0,153.3 V376.0 Z" fill="#f47230"><title>Pulsar Workflows, All tickets: 34 of 39</title></path>
+<text x="188.0" y="141.3" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">34/39</text>
 <text x="148.0" y="398" font-size="13" fill="#191919" text-anchor="middle">All tickets</text>
 <text x="148.0" y="416" font-size="12" fill="#666666" text-anchor="middle">39 tickets</text>
-<path d="M269.0,376.0 V120.0 Q269.0,116.0 273.0,116.0 H311.0 Q315.0,116.0 315.0,120.0 V376.0 Z" fill="#257de0"><title>Baseline (no procedure), No write needed: 4 of 4</title></path>
-<text x="292.0" y="108.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">4/4</text>
-<path d="M317.0,376.0 V120.0 Q317.0,116.0 321.0,116.0 H359.0 Q363.0,116.0 363.0,120.0 V376.0 Z" fill="#f47230"><title>Pulsar Workflows, No write needed: 4 of 4</title></path>
-<text x="340.0" y="108.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">4/4</text>
+<path d="M257.0,376.0 V120.0 Q257.0,116.0 261.0,116.0 H291.0 Q295.0,116.0 295.0,120.0 V376.0 Z" fill="#257de0"><title>Baseline (no procedure), No write needed: 4 of 4</title></path>
+<text x="276.0" y="108.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">4/4</text>
+<path d="M297.0,376.0 V120.0 Q297.0,116.0 301.0,116.0 H331.0 Q335.0,116.0 335.0,120.0 V376.0 Z" fill="#00b894"><title>Baseline + confirmation rule, No write needed: 4 of 4</title></path>
+<text x="316.0" y="108.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">4/4</text>
+<path d="M337.0,376.0 V120.0 Q337.0,116.0 341.0,116.0 H371.0 Q375.0,116.0 375.0,120.0 V376.0 Z" fill="#f47230"><title>Pulsar Workflows, No write needed: 4 of 4</title></path>
+<text x="356.0" y="108.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">4/4</text>
 <text x="316.0" y="398" font-size="13" fill="#191919" text-anchor="middle">No write needed</text>
 <text x="316.0" y="416" font-size="12" fill="#666666" text-anchor="middle">4 tickets</text>
-<text x="460.0" y="368.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">0/24</text>
-<path d="M485.0,376.0 V163.3 Q485.0,159.3 489.0,159.3 H527.0 Q531.0,159.3 531.0,163.3 V376.0 Z" fill="#f47230"><title>Pulsar Workflows, One write: 20 of 24</title></path>
-<text x="508.0" y="151.3" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">20/24</text>
+<text x="444.0" y="368.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">0/24</text>
+<path d="M465.0,376.0 V271.7 Q465.0,267.7 469.0,267.7 H499.0 Q503.0,267.7 503.0,271.7 V376.0 Z" fill="#00b894"><title>Baseline + confirmation rule, One write: 10 of 24</title></path>
+<text x="484.0" y="259.7" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">10/24</text>
+<path d="M505.0,376.0 V163.3 Q505.0,159.3 509.0,159.3 H539.0 Q543.0,159.3 543.0,163.3 V376.0 Z" fill="#f47230"><title>Pulsar Workflows, One write: 20 of 24</title></path>
+<text x="524.0" y="151.3" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">20/24</text>
 <text x="484.0" y="398" font-size="13" fill="#191919" text-anchor="middle">One write</text>
 <text x="484.0" y="416" font-size="12" fill="#666666" text-anchor="middle">24 tickets</text>
-<text x="628.0" y="368.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">0/11</text>
-<path d="M653.0,376.0 V143.6 Q653.0,139.6 657.0,139.6 H695.0 Q699.0,139.6 699.0,143.6 V376.0 Z" fill="#f47230"><title>Pulsar Workflows, Two or more writes: 10 of 11</title></path>
-<text x="676.0" y="131.6" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">10/11</text>
+<text x="612.0" y="368.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">0/11</text>
+<path d="M633.0,376.0 V309.1 Q633.0,305.1 637.0,305.1 H667.0 Q671.0,305.1 671.0,309.1 V376.0 Z" fill="#00b894"><title>Baseline + confirmation rule, Two or more writes: 3 of 11</title></path>
+<text x="652.0" y="297.1" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">3/11</text>
+<path d="M673.0,376.0 V143.6 Q673.0,139.6 677.0,139.6 H707.0 Q711.0,139.6 711.0,143.6 V376.0 Z" fill="#f47230"><title>Pulsar Workflows, Two or more writes: 10 of 11</title></path>
+<text x="692.0" y="131.6" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">10/11</text>
 <text x="652.0" y="398" font-size="13" fill="#191919" text-anchor="middle">Two or more writes</text>
 <text x="652.0" y="416" font-size="12" fill="#666666" text-anchor="middle">11 tickets</text>
 </svg>
