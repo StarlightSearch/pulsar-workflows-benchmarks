@@ -8,4 +8,4 @@ Public benchmarks run against [Pulsar Workflows](https://workflows.pulsarbot.clo
 
 Each benchmark folder has its own README: how to run it, how it was adapted, and the results so far.
 
-Third-party benchmark data keeps its own licence, in the benchmark's `data/` folder.
+This repo is MIT licensed (see [LICENSE](LICENSE)). Third-party benchmark data keeps its own licence, in the benchmark's `data/` folder (τ²-bench is also MIT).
